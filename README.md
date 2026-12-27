@@ -13,13 +13,7 @@ TSU en Tecnologías de la Información (Titulado) · Ingeniería en Desarrollo y
 
 ---
 
-<div align="center">
-  <img src="https://github.com/t1b0ne.png" width="180" height="180" alt="Avatar de perfil" />
-  <br /><br />
-  <p>
-    Desarrollador enfocado en servicios backend, diseño de APIs, bases de datos y automatización de despliegues. Trabajo principalmente con contenedores y pipelines para llevar proyectos académicos y operativos a entornos reproducibles.
-  </p>
-</div>
+Desarrollador enfocado en servicios backend, diseño de APIs, bases de datos y automatización de despliegues. Trabajo principalmente con contenedores y pipelines para llevar proyectos académicos y operativos a entornos reproducibles.
 
 - **Formación:** TSU en TI (Junio 2026) · Ingeniería en curso (proyección Abril 2027).
 - **Ubicación:** Maravatío, Michoacán, México.
@@ -40,45 +34,26 @@ TSU en Tecnologías de la Información (Titulado) · Ingeniería en Desarrollo y
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=t1b0ne&theme=synthwave&hide_border=false&include_all_commits=true&count_private=false" alt="Estadísticas de GitHub" />
-  <br />
-  <img src="https://streak-stats.demolab.com/?user=t1b0ne&theme=synthwave&hide_border=false" alt="Racha de contribuciones" />
-  <br />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=t1b0ne&theme=synthwave&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Lenguajes más usados" />
-</div>
-
-<svg width="100%" viewBox="0 0 1200 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa de contribuciones estilo Tokyo Night">
-  <rect x="0" y="0" width="1200" height="196" rx="0" fill="#1A1B27" stroke="#292E42" stroke-width="2" />
-  <text x="24" y="34" fill="#7AA2F7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">
-    t1b0ne // contribution matrix (tokyo night)
-  </text>
-  <text x="1176" y="34" text-anchor="end" fill="#A9B1D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-    Less
-  </text>
-  <rect x="1050" y="23" width="14" height="14" rx="2" fill="#16161E" stroke="#292E42" />
-  <rect x="1070" y="23" width="14" height="14" rx="2" fill="#2A324B" />
-  <rect x="1090" y="23" width="14" height="14" rx="2" fill="#3D59A1" />
-  <rect x="1110" y="23" width="14" height="14" rx="2" fill="#7AA2F7" />
-  <rect x="1130" y="23" width="14" height="14" rx="2" fill="#BB9AF7" />
-  <text x="1152" y="34" fill="#A9B1D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-    More
-  </text>
-  <g transform="translate(24, 54)">
-    <!-- 52 columnas x 7 filas en ancho completo -->
-    <g id="cells">
-      <!-- Fila 0 -->
-      <rect x="0" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="22" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="44" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="66" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="88" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="110" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="132" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="154" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="176" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="198" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="220" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="242" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="264" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="286" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="308" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="330" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="352" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="374" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="396" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="418" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="440" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="462" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="484" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="506" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="528" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="550" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="572" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="594" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="616" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="638" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="660" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="682" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="704" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="726" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="748" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="770" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="792" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="814" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="836" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="858" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="880" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="902" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="924" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="946" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="968" y="0" width="18" height="18" rx="2" fill="#2A324B"/><rect x="990" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="1012" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="1034" y="0" width="18" height="18" rx="2" fill="#16161E"/><rect x="1056" y="0" width="18" height="18" rx="2" fill="#BB9AF7"/><rect x="1078" y="0" width="18" height="18" rx="2" fill="#7AA2F7"/><rect x="1100" y="0" width="18" height="18" rx="2" fill="#3D59A1"/><rect x="1122" y="0" width="18" height="18" rx="2" fill="#7ECEC5"/>
-      <!-- Filas 1-6 (repetición escalonada para completar la matriz) -->
-      <rect x="0" y="22" width="1140" height="18" rx="2" fill="#2A324B" opacity="0.45"/>
-      <rect x="0" y="44" width="1140" height="18" rx="2" fill="#3D59A1" opacity="0.55"/>
-      <rect x="0" y="66" width="1140" height="18" rx="2" fill="#7AA2F7" opacity="0.45"/>
-      <rect x="0" y="88" width="1140" height="18" rx="2" fill="#2A324B" opacity="0.6"/>
-      <rect x="0" y="110" width="1140" height="18" rx="2" fill="#BB9AF7" opacity="0.4"/>
-      <rect x="0" y="132" width="1140" height="18" rx="2" fill="#7ECEC5" opacity="0.35"/>
-    </g>
-  </g>
-</svg>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats.shion.dev/api?username=t1b0ne&theme=synthwave&hide_border=false&include_all_commits=true&count_private=false" width="100%" alt="Estadísticas de GitHub" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=t1b0ne&theme=synthwave&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="100%" alt="Lenguajes más usados" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="https://streak-stats.demolab.com/?user=t1b0ne&theme=synthwave&hide_border=false" width="100%" alt="Racha de contribuciones" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="https://ghchart.rshah.org/7AA2F7/t1b0ne" width="100%" alt="Matriz de contribuciones" />
+    </td>
+  </tr>
+</table>
 
 ---
 
